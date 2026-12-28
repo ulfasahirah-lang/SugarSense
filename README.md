@@ -17,7 +17,7 @@ Aplikasi web Laravel untuk memantau kadar gula dalam cemilan/snack harian, dises
 
 ---
 
-## 🚀 Setup & Instalasi
+## Setup & Instalasi
 
 ### Requirement
 - PHP ^8.2

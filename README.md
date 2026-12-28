@@ -1,19 +1,19 @@
-# 🍬 SugarSense — Sugar Tracker App
+# SugarSense — Sugar Tracker App
 
 Aplikasi web Laravel untuk memantau kadar gula dalam cemilan/snack harian, disesuaikan dengan kondisi tubuh pengguna.
 
 ---
 
-## ✨ Fitur
+## Fitur
 
-- 🔐 **Auth** — Register, Login, Remember Me
-- 🧮 **Kalkulator Gula Harian** — Berdasarkan BB, TB, usia, gender, dan level aktivitas (panduan WHO)
-- 🔍 **Search Cemilan** — Live search + filter kategori & risk level
-- 📊 **Detail Snack** — Kalkulator porsi, sugar per 100g, kalori, risk level (hijau/kuning/merah)
-- 📝 **Sugar Log** — Catat konsumsi harian, hapus, lihat progress bar real-time
-- 📈 **Analitik 30 Hari** — Grafik tren, top snack, saran kesehatan
-- 🛡️ **Admin Panel** — CRUD database snack, import CSV, statistik user
-- 🎨 **UI Dark Mode** — Desain hijau-hitam modern dengan Chart.js & Alpine.js
+- **Auth** — Register, Login, Remember Me
+- **Kalkulator Gula Harian** — Berdasarkan BB, TB, usia, gender, dan level aktivitas (panduan WHO)
+- **Search Cemilan** — Live search + filter kategori & risk level
+- **Detail Snack** — Kalkulator porsi, sugar per 100g, kalori, risk level (hijau/kuning/merah)
+- **Sugar Log** — Catat konsumsi harian, hapus, lihat progress bar real-time
+- **Analitik 30 Hari** — Grafik tren, top snack, saran kesehatan
+- **Admin Panel** — CRUD database snack, import CSV, statistik user
+- **UI Dark Mode** — Desain hijau-hitam modern dengan Chart.js & Alpine.js
 
 ---
 
